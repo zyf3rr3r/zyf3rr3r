@@ -1,8 +1,20 @@
-# Frenzel Ferrer
+<p align="center">
+  <a href="https://frenzelferrer.me/">
+    <img width="680" src="https://frenzelferrer.me/og.png" alt="Frenzel Ferrer, full-stack web developer. Open my portfolio.">
+  </a>
+</p>
 
-I’m an IT student and full-stack developer based in the Philippines. My projects span offline Android apps, PHP and MySQL web applications, and ESP32-S3 firmware.
+<p align="center">
+  I’m an IT student in the Philippines. I build offline Android apps, web applications, and ESP32-S3 firmware.
+</p>
 
-[Portfolio](https://frenzelferrer.me/) · [Selected work](#selected-work) · [CTF results](#security-competitions)
+<p align="center">
+  <strong><a href="https://frenzelferrer.me/">View my portfolio · frenzelferrer.me</a></strong>
+</p>
+
+<p align="center">
+  <a href="#selected-work">Selected work</a> · <a href="#security-competitions">CTF results</a>
+</p>
 
 ## Selected work
 
@@ -10,12 +22,12 @@ I’m an IT student and full-stack developer based in the Philippines. My projec
 
 C++ firmware for the ESP32-S3 that limits radio activity based on temperature and available memory. PocketOS, the console served by the board, shows live diagnostics in a phone browser.
 
-<a href="https://github.com/zyf3rr3r/NEXUS-GUARD#nexus-s3-hardware">
-  <img width="360" src="https://github.com/zyf3rr3r/NEXUS-GUARD/raw/main/docs/images/nexus-s3-board.jpg" alt="NEXUS-S3 development board connected over USB-C with its red status LED lit">
-</a>
-
 <details>
-<summary>See the PocketOS console</summary>
+<summary>See the ESP32-S3 board and PocketOS console</summary>
+
+<a href="https://github.com/zyf3rr3r/NEXUS-GUARD#nexus-s3-hardware">
+  <img width="320" src="https://github.com/zyf3rr3r/NEXUS-GUARD/raw/main/docs/images/nexus-s3-board.jpg" alt="NEXUS-S3 development board connected over USB-C with its red status LED lit">
+</a>
 
 <a href="https://github.com/zyf3rr3r/NEXUS-GUARD/blob/main/docs/pocketos-screenshots.md">
   <img width="260" src="https://github.com/zyf3rr3r/NEXUS-GUARD/raw/main/docs/screenshots/overview.png" alt="PocketOS showing temperature, free memory, uptime, and Guard status">
