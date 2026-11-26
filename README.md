@@ -9,7 +9,11 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://frenzelferrer.me/">View my portfolio · frenzelferrer.me</a></strong>
+  <a href="https://frenzelferrer.me/">
+    <img src="https://img.shields.io/badge/Visit_my_portfolio-2563EB?style=for-the-badge" alt="Visit my portfolio at frenzelferrer.me">
+  </a>
+  <br>
+  <a href="https://frenzelferrer.me/">frenzelferrer.me</a>
 </p>
 
 <p align="center">
@@ -42,6 +46,10 @@ C++ firmware for the ESP32-S3 that limits radio activity based on temperature an
 - **[TuonTa!](https://github.com/zyf3rr3r/mobile-app-starter-project-v2)** · An offline Android study planner built with React Native and Expo. It keeps deadlines, reminders, and focus sessions on the device.
 - **[Texsico](https://github.com/zyf3rr3r/Texsico)** · A social networking web app built with PHP and MySQL.
 - **[CHRONO//BREACH](https://github.com/zyf3rr3r/Chrono-Breach-V2)** · A sci-fi arena shooter built with JavaScript and HTML Canvas.
+
+## Tech stack
+
+`TypeScript` · `React Native` · `PHP` · `MySQL` · `C++` · `ESP32-S3`
 
 ## Security competitions
 
