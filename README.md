@@ -1,17 +1,17 @@
 # Frenzel Ferrer
 
-**[Portfolio · frenzelferrer.me](https://frenzelferrer.me/)**
+**[Visit my portfolio ↗](https://frenzelferrer.me/)** · [Credentials](https://frenzelferrer.me/#certifications) · [Contact](https://frenzelferrer.me/#contact)
 
-I’m an IT student in the Philippines. I build web apps, offline tools for Android, and firmware for the ESP32-S3.
+I study IT at Saint Michael College of Caraga in the Philippines. I build web apps and offline Android tools. I also work with ESP32 boards and compete in CTFs, where I’m interested in packet analysis and digital forensics.
 
-## Selected work
+## On the bench
 
-### [NEXUS-GUARD](https://github.com/zyf3rr3r/NEXUS-GUARD)
+**[NEXUS-GUARD](https://github.com/zyf3rr3r/NEXUS-GUARD)** is my ESP32-S3 firmware project. PocketOS lets me check the board’s temperature, free memory, and uptime from my phone. The firmware uses temperature and memory limits to decide when the radios can run.
 
-C++ firmware for the ESP32-S3 that limits radio activity based on temperature and available memory. PocketOS, the console served by the board, shows live diagnostics in a phone browser.
+**Build notes** · [Board and bench tests](https://github.com/zyf3rr3r/NEXUS-GUARD/blob/main/docs/hardware-baseline.md) · [Firmware architecture](https://github.com/zyf3rr3r/NEXUS-GUARD/blob/main/docs/architecture.md)
 
 <details>
-<summary>See the ESP32-S3 board and PocketOS console</summary>
+<summary>Open the board photo and PocketOS preview</summary>
 
 <a href="https://github.com/zyf3rr3r/NEXUS-GUARD#nexus-s3-hardware">
   <img width="320" src="https://github.com/zyf3rr3r/NEXUS-GUARD/raw/main/docs/images/nexus-s3-board.jpg" alt="NEXUS-S3 development board connected over USB-C with its red status LED lit">
@@ -25,12 +25,18 @@ C++ firmware for the ESP32-S3 that limits radio activity based on temperature an
 
 </details>
 
-### More projects
+## Other projects
 
-- **[TuonTa!](https://github.com/zyf3rr3r/mobile-app-starter-project-v2)** · An offline Android study planner built with React Native and Expo. It keeps deadlines, reminders, and focus sessions on the device.
-- **[Texsico](https://github.com/zyf3rr3r/Texsico)** · A social networking web app built with PHP and MySQL.
-- **[CHRONO//BREACH](https://github.com/zyf3rr3r/Chrono-Breach-V2)** · A sci-fi arena shooter built with JavaScript and HTML Canvas.
+- **[TuonTa!](https://github.com/zyf3rr3r/mobile-app-starter-project-v2)** · An offline Android planner for class deadlines, reminders, and focus sessions. React Native and Expo.
+- **[Texsico](https://github.com/zyf3rr3r/Texsico)** · A small social network with profiles, posts, comments, and direct chat. PHP and MySQL.
+- **[CHRONO//BREACH](https://github.com/zyf3rr3r/Chrono-Breach-V2)** · A sci-fi arena shooter that runs in the browser. JavaScript and Canvas.
 
-## Security competitions
+## Capture the Flag
 
-My team placed first among 16 colleges and universities at the 2026 DICT Hack4Gov 5 Caraga regional CTF. I placed third individually.
+My team placed first among 16 colleges and universities at the 2026 DICT Hack4Gov 5 Caraga regional CTF. I placed third individually and qualified for the National Finals in Manila. [Competition recap](https://frenzelferrer.me/#cybersecurity)
+
+## GitHub activity
+
+[![Isometric chart of public GitHub activity, with contributions on 81 of 182 days](github-profile-assets/activity.png)](github-profile-assets/activity.png)
+
+Public contribution calendar snapshot · May 24–Nov 21, 2026
