@@ -1,8 +1,18 @@
-# Frenzel Ferrer
+[![Frenzel Ferrer, full-stack developer and IT student. Project marks for TuonTa!, MuraTech PH, CHRONO//BREACH, CCIS ORS, Texsico, Sugarcloud, and NEXUS-GUARD. The full technology list follows below.](github-profile-assets/banner.webp)](https://frenzelferrer.me/)
 
 **[Visit my portfolio ↗](https://frenzelferrer.me/)** · [Credentials](https://frenzelferrer.me/#certifications) · [Contact](https://frenzelferrer.me/#contact)
 
 I study IT at Saint Michael College of Caraga in the Philippines. I build web apps and offline Android tools. I also work with ESP32 boards and compete in CTFs, where I’m interested in packet analysis and digital forensics.
+
+<details>
+<summary>Full technology list</summary>
+
+- **Web and design** · HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Bootstrap, HTML5 Canvas, Figma
+- **Mobile and firmware** · React Native, Expo, React Navigation, AsyncStorage, Expo Notifications, C++, ESP32-S3, ESP-IDF, Arduino
+- **Backend and data** · Node.js, Express, PHP, MySQL, PostgreSQL, Prisma, Drizzle, Postman, XAMPP
+- **Security and version control** · Kali Linux, Wireshark, Burp Suite, Nmap, Git, GitHub
+
+</details>
 
 ## On the bench
 
