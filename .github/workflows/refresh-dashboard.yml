@@ -1,0 +1,39 @@
+name: Refresh profile dashboard
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+
+concurrency:
+  group: profile-dashboard
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Check the data collector
+        run: node --test blueprint/activity.test.mjs
+      - name: Refresh the calendar and repository summary
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node blueprint/build.mjs --refresh
+      - name: Verify the generated graphics
+        run: |
+          node --test blueprint/render.test.mjs
+          python3 -c "import glob,xml.etree.ElementTree as ET; [ET.parse(p) for p in glob.glob('github-profile-assets/blueprint/*.svg')]"
+      - name: Publish only dashboard changes
+        run: |
+          git add -- blueprint/activity.json blueprint/activity.md github-profile-assets/blueprint/dashboard*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update public profile activity'
+          git push origin HEAD:main

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 358" width="960" height="358" role="img" aria-labelledby="caption" stroke-linejoin="round" stroke-linecap="round">
+<title id="caption">Tools I use for software, firmware and security</title>
+<defs>
+<linearGradient id="wash" x2="1" y2=".65"><stop stop-color="#1256a9"/><stop offset=".63" stop-color="#0c428e"/><stop offset="1" stop-color="#082f70"/></linearGradient>
+<linearGradient id="metal" x2=".4" y2="1"><stop stop-color="#378bd9"/><stop offset=".65" stop-color="#144e9a"/><stop offset="1" stop-color="#0b3677"/></linearGradient>
+<radialGradient id="shine"><stop stop-color="#54e9ff" stop-opacity=".56"/><stop offset="1" stop-color="#56daff" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+ <path d="M0 25H100M0 50H100M0 75H100M25 0V100M50 0V100M75 0V100" stroke="#86c2ff" opacity=".115" stroke-width=".85"/>
+ <path d="M0 100V0H100" stroke="#86c2ff" opacity=".19" fill="none" stroke-width="1.8"/>
+</pattern>
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+.mono{font-family:Consolas,'Liberation Mono',monospace}
+.trace{stroke-dasharray:16 105;stroke-dashoffset:17;opacity:0}
+@media(prefers-reduced-motion:no-preference){
+.trace{animation:flow 8s linear infinite}
+@keyframes flow{0%{stroke-dashoffset:17;opacity:0}4%,19%{opacity:1}24%,100%{stroke-dashoffset:-101;opacity:0}}
+
+}
+</style>
+</defs>
+<rect x="0" y="0" width="960" height="358" fill="url(#wash)" rx="0" />
+<rect x="0" y="0" width="960" height="358" fill="url(#grid)" rx="0" />
+<path d="M.5 .5H959.5V357.5H.5Z" stroke="#518ed2" stroke-width="1" fill="none" />
+<path d="M12 16h8M16 12v8" stroke="#518ed2" stroke-width="1" fill="none" /><path d="M12 342h8M16 338v8" stroke="#518ed2" stroke-width="1" fill="none" /><path d="M940 16h8M944 12v8" stroke="#518ed2" stroke-width="1" fill="none" /><path d="M940 342h8M944 338v8" stroke="#518ed2" stroke-width="1" fill="none" />
+<text x="44" y="51" font-size="19" font-weight="600" letter-spacing="1.3" fill="#86f3ff" text-anchor="start" class="mono">TOOLS I USE</text><path d="M212 45H916" stroke="#74b4e6" stroke-width="1" fill="none" /><path d="M480 91V323M44 202H916" stroke="#5189c7" stroke-width="1" fill="none" /><g transform="translate(89 139) scale(1.03)" ><g stroke="#effaff" stroke-width="2.1" fill="none"><rect x="-35" y="-26" width="70" height="52" rx="4"/><path d="M-35 -13H35M-28 -19H-25M-19 -19H-16M-13 -4L-23 6 -13 16M13 -4 23 6 13 16M5 -6 -5 18"/></g><path d="M-35 -13H35" stroke="#ffdb89" stroke-width="3.8" fill="none" pathLength="100" class="trace" style="animation-delay:0s"/></g><text x="155" y="124" font-size="25" font-weight="700" letter-spacing="-1.175" fill="#effaff" text-anchor="start">Web &amp; design</text><text x="155" y="155" font-size="21" font-weight="400" letter-spacing="0" fill="#bbdeff" text-anchor="start">TypeScript, React, Next.js</text><text x="155" y="183" font-size="21" font-weight="400" letter-spacing="0" fill="#bbdeff" text-anchor="start">Tailwind CSS, Figma</text><g transform="translate(544 139) scale(1.03)" ><g stroke="#effaff" stroke-width="2.1" fill="none"><ellipse cx="0" cy="-22" rx="30" ry="10"/><path d="M-30 -22V22a30 10 0 0 0 60 0V-22 M-30 -7a30 10 0 0 0 60 0M-30 8a30 10 0 0 0 60 0"/></g><path d="M-30 8a30 10 0 0 0 60 0" stroke="#ffdb89" stroke-width="3.8" fill="none" pathLength="100" class="trace" style="animation-delay:0.61s"/></g><text x="610" y="124" font-size="25" font-weight="700" letter-spacing="-1.175" fill="#effaff" text-anchor="start">Backend &amp; data</text><text x="610" y="155" font-size="21" font-weight="400" letter-spacing="0" fill="#bbdeff" text-anchor="start">Laravel, Node.js, Python</text><text x="610" y="183" font-size="21" font-weight="400" letter-spacing="0" fill="#bbdeff" text-anchor="start">MySQL, Redis, PostgreSQL</text><g transform="translate(89 281) scale(1.03)" ><g stroke="#effaff" stroke-width="2.1" fill="none"><rect x="-24" y="-34" width="43" height="68" rx="6"/><path d="M-9 -28H4M-9 28H4M-11 -5H6V12H-11ZM-6 -5V-11M1 -5V-11M-6 12V18M1 12V18M-16 0H-11M-16 7H-11M6 0H11M6 7H11"/></g><path d="M-11 -5H6V12H-11Z" stroke="#ffdb89" stroke-width="3.8" fill="none" pathLength="100" class="trace" style="animation-delay:1.22s"/></g><text x="155" y="266" font-size="25" font-weight="700" letter-spacing="-1.175" fill="#effaff" text-anchor="start">Mobile &amp; firmware</text><text x="155" y="297" font-size="21" font-weight="400" letter-spacing="0" fill="#bbdeff" text-anchor="start">React Native, Expo, C++</text><text x="155" y="325" font-size="21" font-weight="400" letter-spacing="0" fill="#bbdeff" text-anchor="start">ESP32-S3, ESP-IDF, Arduino</text><g transform="translate(544 281) scale(1.03)" ><g stroke="#effaff" stroke-width="2.1" fill="none"><path d="M0 -33L29 -22V0Q29 20 0 34Q-29 20 -29 0V-22ZM-21 0H-10L-4 -10 4 10 10 0H21"/></g><path d="M-21 0H-10L-4 -10 4 10 10 0H21" stroke="#ffdb89" stroke-width="3.8" fill="none" pathLength="100" class="trace" style="animation-delay:1.83s"/></g><text x="610" y="266" font-size="25" font-weight="700" letter-spacing="-1.175" fill="#effaff" text-anchor="start">Security &amp; forensics</text><text x="610" y="297" font-size="21" font-weight="400" letter-spacing="0" fill="#bbdeff" text-anchor="start">Wireshark, Burp Suite</text><text x="610" y="325" font-size="21" font-weight="400" letter-spacing="0" fill="#bbdeff" text-anchor="start">Kali Linux, Nmap</text>
+</svg>
